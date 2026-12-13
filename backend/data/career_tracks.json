@@ -1,0 +1,104 @@
+[
+  {
+    "id": "ai-ml-engineer",
+    "title": "AI / Machine Learning Engineer",
+    "category": "Artificial Intelligence",
+    "demand_level": "Very High",
+    "avg_entry_ctc_inr": "10–18 LPA",
+    "avg_global_salary_usd": "$125,000",
+    "core_skills": ["python", "machine learning", "scikit-learn", "pytorch", "deep learning", "nlp", "sql", "fastapi", "docker", "llm", "rag", "pandas", "numpy"],
+    "bonus_skills": ["kubernetes", "mlflow", "langchain", "aws", "spark", "transformers"],
+    "min_cgpa_recommended": 7.5,
+    "summary": "Designs, trains, evaluates, and deploys predictive ML models and generative AI pipelines into production applications.",
+    "sample_projects": [
+      "End-to-End Student Risk Predictor with SHAP Explainability & FastAPI",
+      "Domain-Specific RAG Assistant with Hybrid Vector + BM25 Search",
+      "Real-Time Anomaly Detection Microservice with MLflow Tracking"
+    ]
+  },
+  {
+    "id": "full-stack-developer",
+    "title": "Full-Stack Software Engineer",
+    "category": "Software Engineering",
+    "demand_level": "High",
+    "avg_entry_ctc_inr": "8–15 LPA",
+    "avg_global_salary_usd": "$112,000",
+    "core_skills": ["react", "typescript", "javascript", "node.js", "python", "fastapi", "sql", "postgresql", "rest api", "git", "tailwind css", "docker"],
+    "bonus_skills": ["next.js", "redis", "graphql", "aws", "ci/cd", "testing"],
+    "min_cgpa_recommended": 7.0,
+    "summary": "Builds scalable web platforms across modern reactive frontends, resilient APIs, relational databases, and cloud deployments.",
+    "sample_projects": [
+      "Multi-Tenant SaaS Analytics Dashboard with Role-Based Auth",
+      "Real-Time Collaborative Kanban & Notification Engine using WebSockets",
+      "Automated E-Commerce Checkout API with Idempotency & Redis Caching"
+    ]
+  },
+  {
+    "id": "data-scientist-analyst",
+    "title": "Data Scientist & Analytics Engineer",
+    "category": "Data & Analytics",
+    "demand_level": "High",
+    "avg_entry_ctc_inr": "7–14 LPA",
+    "avg_global_salary_usd": "$108,000",
+    "core_skills": ["python", "sql", "pandas", "statistics", "scikit-learn", "data visualization", "tableau", "power bi", "excel", "a/b testing"],
+    "bonus_skills": ["dbt", "snowflake", "airflow", "bigquery", "spark"],
+    "min_cgpa_recommended": 7.2,
+    "summary": "Transforms messy operational datasets into statistical models, A/B experiments, and executive KPI dashboards.",
+    "sample_projects": [
+      "Customer Churn Cohort Model & Revenue Retention Simulator",
+      "Supply Chain Demand Forecasting Pipeline with Prophet & XGBoost",
+      "Interactive SaaS Funnel Attribution & Experimentation Dashboard"
+    ]
+  },
+  {
+    "id": "cloud-devops-engineer",
+    "title": "Cloud & DevOps / MLOps Engineer",
+    "category": "Cloud Infrastructure",
+    "demand_level": "High",
+    "avg_entry_ctc_inr": "8–16 LPA",
+    "avg_global_salary_usd": "$118,000",
+    "core_skills": ["linux", "docker", "kubernetes", "aws", "ci/cd", "github actions", "terraform", "python", "bash", "networking", "monitoring"],
+    "bonus_skills": ["prometheus", "grafana", "helm", "gcp", "azure", "ansible"],
+    "min_cgpa_recommended": 6.8,
+    "summary": "Automates cloud infrastructure, container orchestration, observability, and zero-downtime CI/CD delivery.",
+    "sample_projects": [
+      "Zero-Downtime Blue-Green Kubernetes Deployment Pipeline via GitHub Actions",
+      "Infrastructure-as-Code Multi-AZ VPC & ECS Stack in Terraform",
+      "Automated Observability Stack with Prometheus, Grafana & Alertmanager"
+    ]
+  },
+  {
+    "id": "product-management-tech",
+    "title": "Associate Product Manager (AI & SaaS)",
+    "category": "Product & Strategy",
+    "demand_level": "Growing",
+    "avg_entry_ctc_inr": "9–16 LPA",
+    "avg_global_salary_usd": "$115,000",
+    "core_skills": ["product strategy", "sql", "analytics", "user research", "wireframing", "figma", "a/b testing", "agile", "communication", "roadmap"],
+    "bonus_skills": ["python", "ai literacy", "mixpanel", "jira", "growth metrics"],
+    "min_cgpa_recommended": 7.0,
+    "summary": "Bridges engineering, AI capabilities, UX design, and business KPIs to ship high-impact digital products.",
+    "sample_projects": [
+      "AI Feature PRD, North-Star Metrics Tree & Activation Funnel Teardown",
+      "Interactive SaaS Onboarding Redesign Prototype in Figma with User Testing",
+      "Retention Cohort Deep-Dive Using SQL & Experiment Prioritization Matrix"
+    ]
+  },
+  {
+    "id": "cybersecurity-analyst",
+    "title": "Application & Cloud Security Engineer",
+    "category": "Cybersecurity",
+    "demand_level": "High",
+    "avg_entry_ctc_inr": "7–14 LPA",
+    "avg_global_salary_usd": "$114,000",
+    "core_skills": ["linux", "networking", "owasp", "python", "security auditing", "iam", "cryptography", "siem", "vulnerability assessment", "cloud security"],
+    "bonus_skills": ["burp suite", "wireshark", "kubernetes security", "soc2", "devsecops"],
+    "min_cgpa_recommended": 6.8,
+    "summary": "Hardens web applications, APIs, and cloud infrastructure against threats through automated DevSecOps and penetration testing.",
+    "sample_projects": [
+      "Automated OWASP API Security Scanner Integrated into CI/CD",
+      "Phishing & Scam URL Classifier with Threat Intelligence Enrichment",
+      "Zero-Trust IAM Audit & Anomaly Alerting Pipeline"
+    ]
+  }
+]

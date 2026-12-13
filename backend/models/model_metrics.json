@@ -1,0 +1,79 @@
+{
+  "trained_at": "2026-12-13T13:03:53.080303+00:00",
+  "dataset": {
+    "path": "backend/data/student_career_dataset.csv",
+    "rows": 2500,
+    "train_rows": 2000,
+    "test_rows": 500,
+    "features_count": 12,
+    "placement_ready_rate_pct": 66.24,
+    "avg_cgpa": 7.56,
+    "avg_final_score": 65.36
+  },
+  "placement_classifier": {
+    "algorithm": "GradientBoostingClassifier (Scikit-Learn)",
+    "accuracy": 0.922,
+    "precision": 0.9451,
+    "recall": 0.9366,
+    "f1_score": 0.9408,
+    "roc_auc": 0.9824,
+    "cv_5fold_roc_auc_mean": 0.9774,
+    "cv_5fold_roc_auc_std": 0.0054,
+    "feature_importances_pct": [
+      {
+        "feature": "cgpa",
+        "importance": 36.18
+      },
+      {
+        "feature": "active_backlogs",
+        "importance": 16.35
+      },
+      {
+        "feature": "aptitude_score",
+        "importance": 14.17
+      },
+      {
+        "feature": "internships",
+        "importance": 8.64
+      },
+      {
+        "feature": "projects_completed",
+        "importance": 7.55
+      },
+      {
+        "feature": "coding_hours_per_week",
+        "importance": 5.96
+      },
+      {
+        "feature": "attendance_pct",
+        "importance": 5.2
+      },
+      {
+        "feature": "communication_score",
+        "importance": 3.0
+      },
+      {
+        "feature": "hackathons_participated",
+        "importance": 1.11
+      },
+      {
+        "feature": "branch",
+        "importance": 0.87
+      },
+      {
+        "feature": "certifications",
+        "importance": 0.83
+      },
+      {
+        "feature": "degree",
+        "importance": 0.13
+      }
+    ]
+  },
+  "performance_regressor": {
+    "algorithm": "RandomForestRegressor (Scikit-Learn)",
+    "r2_score": 0.8843,
+    "mae": 2.8014,
+    "rmse": 3.4765
+  }
+}
